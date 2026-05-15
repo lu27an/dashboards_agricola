@@ -1,0 +1,22 @@
+[general]
+name=Dashboards Agricolas
+qgisMinimumVersion=3.16
+description=Gera dashboards HTML interativos para monitoramento agricola de talhoes.
+version=1.2.0
+author=Luan Augusto Barboza Simão
+email=luan.simao1999@gmail.com
+about=Plugin com sete dashboards HTML standalone gerados direto do QGIS: Planejamento de Voo, Variedades e Estagios, Restituicao de Linhas, Situacao dos Talhoes, NDVI/EVI (Brazil Data Cube), Maturacao (Delta NDVI) e Infestacoes de Plantas Daninhas. Todos incluem mapa Leaflet, graficos Chart.js, secoes colapsaveis, filtros dinamicos, KPIs de area e projecao SIRGAS 2000 automatica.
+tracker=https://github.com/lu27an/dashboards_agricola/issues
+repository=https://github.com/lu27an/dashboards_agricola
+homepage=https://github.com/lu27an
+tags=agricultura,cana-de-acucar,drone,talhao,dashboard,leaflet,variedades,fenologia,restituicao,situacao
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+server=False
+hasProcessingProvider=True
+
+[changelog]
+1.2.0=Sete dashboards (Voo, Variedades, Restituição, Situação, NDVI, Maturação, Infestações). Integração Brazil Data Cube.
+1.1.0=Quarto dashboard Situacao dos Talhoes. Secoes colapsaveis. Zona UTM no log. Correcoes de layout.
